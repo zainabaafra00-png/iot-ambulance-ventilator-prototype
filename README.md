@@ -39,8 +39,16 @@ Electronics and Communication Engineering, Bearys Institute of Technology, Manga
 4. Run the main Python file.
 
 
+## Team
+- Ayshath Muneeza
+- Sahina
+- Varsha M
+- Zainabath Afra
+
 ## My role
 I helped assemble and connect the components, set up the MIT App Inventor app for the alert system, assisted with programming, and worked on the PPT and presentation.
 
 ## Publication
 Our team published a paper on this project at SURF 2026.
+
+> Note: The source code is not uploaded yet.
