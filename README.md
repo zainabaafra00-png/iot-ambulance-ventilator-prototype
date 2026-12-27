@@ -21,6 +21,13 @@ Electronics and Communication Engineering, Bearys Institute of Technology, Manga
 - Ambu bag with compression linkage
 - Battery pack
 
+## Photos
+![Ventilator prototype](ventilator-prototype.jpg)
+
+![System flow chart](ventilator-flowchart.jpg)
+
+![Ventilator prototype](iot%20ventilator.jpeg)
+
 ## Software
 - Raspberry Pi OS and Python (Thonny)
 - Blynk IoT
